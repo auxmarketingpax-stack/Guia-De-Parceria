@@ -1,0 +1,23 @@
+INCLUIR
+
+RIO VERDE
+ODONTOLOGIA
+Clinica Exemplo
+15% de desconto em consultas
+Rua Exemplo, 123 - Centro
+WhatsApp: (64) 99999-0000
+
+SANTA HELENA DE GOIAS
+FARMACIA
+Farmacia Modelo
+10% de desconto em medicamentos
+Avenida Central, 456
+Telefone: (64) 3333-4444
+
+EXCLUIR EMPRESAS
+Clinica Antiga
+Farmacia Velha
+
+EXCLUIR SEGMENTOS
+RIO VERDE > NUTRICAO
+SANTA HELENA DE GOIAS > LABORATORIO

@@ -1,0 +1,44 @@
+﻿PARA_COUNT=545
+SECTIONS=14
+STORY_LEN=12436
+1`t[Título 2]`tÍndice
+2`t[]`tRio Verde	02
+3`t[Sumário 1]`tMontividiu	12
+4`t[Sumário 1]`tAparecida do Rio Doce	12
+5`t[Sumário 1]`tSanto Antônio da Barra	13
+10`t[Título 3]`tAcesse nossas Redes Sociais:
+11`t[Título 4]`t@paxrioverde / @paxmontividiu
+12`t[Título 7]`tE fique por dentro de todas as nossas parcerias!
+14`t[Título 5]`tWhatsApp - Convênios
+15`t[Título 9]`t/(64) 98403-7105
+19`t[Normal]`tVersão 1.01.2026
+23`t[Normal]`t*sujeito a alteração sem aviso prévio
+25`t[Título 1]`tRio Verde
+27`t[Título 6]`tACADEMIA
+28`t[Título 8]`tAtlética Academia
+29`t[Corpo de texto]`tDesc.: 15% à vista na mensalidade.
+30`t[Normal]`tRua Jerônimo Martins, 536 - Pq.
+31`t[Normal]`tBandeirantes
+32`t[Normal]`t(64) 98112-8792
+35`t[Título 6]`tALIMENTAÇÃO
+36`t[Título 8]`tMontana Grill
+37`t[Corpo de texto]`tDesc.: Até 15% de desconto no cardápio.
+38`t[Normal]`tBuriti Shopping
+39`t[Normal]`t(64) 99906-0990
+41`t[Título 8]`tPicanha’s Bar e Restaurante
+42`t[Corpo de texto]`tDesc.: 15% de desconto no rodízio.
+43`t[Normal]`tRua Sebastião Freitas da Silva, nº 48, Qd. 22, Lt.12 - Vila Amália
+44`t[Normal]`t(64) 3051-0033 /
+45`t[Normal]`t(64) 99271-1184
+46`t[Título 8]`tQuero Açaí
+47`t[Corpo de texto]`tDesc.: 10% de desconto no cardápio (exceto em promoções).
+48`t[Normal]`tLoja I Rua Major Oscar Campos, 511 - Centro.
+49`t[Normal]`tLoja II Rua 09 Qd.02 Lt.26 - Residencial Tocantins (Drive Thru)
+50`t[Normal]`t(64) 3621-3860 / 3050-5029
+52`t[Título 8]`tQuero Açaí Morada do Sol
+53`t[Corpo de texto]`tDesc. 10% de desconto no cardápio (exceto promoções).
+54`t[Normal]`tRua Rosolino Campos N.637 -
+55`t[Normal]`tMorada do Sol
+56`t[Normal]`t(64) 3613-3375 /
+57`t[Normal]`t(64) 99225-8879
+60`t[Título 6]`tACUPUNTURISTA

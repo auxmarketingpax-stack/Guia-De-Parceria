@@ -1,0 +1,93 @@
+﻿PARA_COUNT=542
+SECTIONS=2
+STORY_LEN=11223
+1`t[Título 2]`tÍndice
+2`t[]`tRio Verde	1
+3`t[Sumário 1]`tMontividiu	15
+4`t[Sumário 1]`tAparecida do Rio Doce	15
+5`t[Sumário 1]`tSanto Antônio da Barra	16
+10`t[Título 3]`tAcesse nossas Redes Sociais:
+11`t[Título 4]`t@paxrioverde / @paxmontividiu
+12`t[Título 7]`tE fique por dentro de todas as nossas parcerias!
+14`t[Título 5]`tWhatsApp - Convênios
+15`t[Título 9]`t/(64) 98403-7105
+19`t[Normal]`tVersão 15.05.2026
+21`t[Normal]`t*sujeito a alteração sem aviso prévio
+23`t[Título 1]`tRio Verde
+25`t[Título 6]`tACADEMIA
+26`t[Título 8]`tA
+27`t[Corpo de texto]`tDesc.: 15% à vista na mensalidade.
+28`t[Normal]`tRua Jerônimo Martins, 536 - Pq.
+29`t[Normal]`tBandeirantes
+30`t[Normal]`t(64) 98112-8792
+33`t[Título 6]`tACUPUNTURISTA
+34`t[Título 8]`tD
+35`t[Corpo de texto]`tDesc.: R$90,00 a sessão para o associado.
+36`t[Normal]`tRua Rui Barbosa n°1261 – Centro Clínica Solares
+37`t[Normal]`t(64) 3212–7473
+40`t[Título 6]`tALIMENTAÇÃO
+41`t[Título 8]`tM
+42`t[Corpo de texto]`tDesc.: Até 15% de desconto no cardápio.
+43`t[Normal]`tBuriti Shopping
+44`t[Normal]`t(64) 99906-0990
+46`t[Título 8]`tP
+47`t[Corpo de texto]`tDesc.: 15% de desconto no rodízio.
+48`t[Normal]`tRua Sebastião Freitas da Silva, nº 48, Qd. 22, Lt.12 - Vila Amália
+49`t[Normal]`t(64) 3051-0033 /
+50`t[Normal]`t(64) 99271-1184
+52`t[Título 8]`t
+53`t[Corpo de texto]`tDesc.: 10% de desconto no cardápio (exceto em promoções).
+54`t[Normal]`tLoja I Rua Major Oscar Campos, 511 - Centro.
+55`t[Normal]`tLoja II Rua 09 Qd.02 Lt.26 - Residencial Tocantins (Drive Thru)
+56`t[Normal]`t(64) 3621-3860 / 3050-5029
+58`t[Título 8]`tQ
+59`t[Corpo de texto]`tDesc. 10% de desconto no cardápio (exceto promoções).
+60`t[Normal]`tRua Rosolino Campos N.637 -
+61`t[Normal]`tMorada do Sol
+62`t[Normal]`t(64) 3613-3375 /
+63`t[Normal]`t(64) 99225-8879
+66`t[Título 6]`tCINEMA
+67`t[Título 8]`tC
+68`t[Corpo de texto]`tValor único: R$10,00 nas sessões.
+69`t[Normal]`tAv. Presidente Vargas N°1470 - Jardim Goiás (Shopping Rio Verde)
+70`t[Normal]`t(64) 3612-4216
+73`t[Título 6]`tCLÍNICA
+74`t[Título 8]`tC
+75`t[Corpo de texto]`tDesc.: 22% em Consultas 9% a 50% em exames.
+76`t[Normal]`tRua Rosulino Ferreira Guimarães nº 840 - Centro
+77`t[Normal]`t(64) 3623-855
+78`t[Normal]`tClínica Radiológica
+79`t[Normal]`tDesconto especiais em exames de imagem
+80`t[Normal]`tRua Major Orcas Campos, N° 159
+81`t[Normal]`t- Setor Central
+82`t[Normal]`t(64) 3623-855
+83`t[Normal]`tDay Medical Center
+84`t[Normal]`tDesconto especiais em exames de imagem
+85`t[Normal]`tAlameda Barrinha. 1800 -
+86`t[Normal]`tVila Modelo
+87`t[Normal]`t(64) 3051-5800
+89`t[Título 8]`tH
+90`t[Corpo de texto]`tDesc.: Especiais em Mamografia, Raio X, Ultrassom e Fisioterapia.
+91`t[Normal]`tRua Tiradentes N°822 – Bairro Santo Agostinho
+92`t[Normal]`t(64) 3612-2400
+95`t[Título 6]`tCLÍNICA VETERINÁRIA
+97`t[Título 6]`tCURSOS E TREINAMENTOS
+98`t[Título 8]`tC
+99`t[Corpo de texto]`tDesc.: 10% de desconto nas mensalidades
+100`t[Normal]`t.Rua Doze de outubro Nº42 -
+101`t[Normal]`tJardim Adriana
+102`t[Normal]`t(64) 3512-9932
+104`t[Título 8]`tE
+105`t[Corpo de texto]`tDesc.: 40% nas Mensalidades.
+106`t[Normal]`tRua Almiro de Moraes, N°554 -
+107`t[Normal]`tSetor Central
+108`t[Normal]`t(64) 3051-0015 /
+109`t[Normal]`t(64) 99995-8013
+111`t[Título 8]`t
+112`t[Corpo de texto]`tDesc.: 20% nos treinamentos.
+113`t[Normal]`tRua 55, N°1326 – Setor Aeroporto
+114`t[Normal]`t(62) 3942-5456 /
+115`t[Normal]`t99962-6522
+117`t[Título 8]`tU
+118`t[Corpo de texto]`tDesc.: 20% de desconto nas mensalidades Polo Ead .
+119`t[Normal]`t(64) 3602-1693

@@ -1,0 +1,182 @@
+﻿---FROM 90---
+90`t[Normal]`tRua 55, N°1326 – Setor Aeroporto
+91`t[Normal]`t(62) 3942-5456 /
+92`t[Normal]`t99962-6522
+94`t[Título 8]`tExcellent Global
+95`t[Corpo de texto]`tDesc.: 40% nas Mensalidades.
+96`t[Normal]`tRua Almiro de Moraes, N°554 -
+97`t[Normal]`tSetor Central
+98`t[Normal]`t(64) 3051-0015 /
+99`t[Normal]`t(64) 99995-8013
+100`t[Título 8]`tUnidombosco - Cursos Ead
+101`t[Corpo de texto]`tDesc.: 20% de desconto nas mensalidades Polo Ead .
+102`t[Normal]`t(64) 3602-1693
+104`t[Título 8]`tCentro Universitário UNIBRAS/ Associação de Ensino Superior de Goiás - AESGO
+105`t[Corpo de texto]`tDesc.: 10% de desconto nas mensalidades
+106`t[Normal]`t.Rua Doze de outubro Nº42 -
+107`t[Normal]`tJardim Adriana
+108`t[Normal]`t(64) 3512-9932
+110`t[Título 6]`tFARMÁCIA DROGARIA E MANIPULAÇÃO
+112`t[Título 8]`tA Terapêutica Farmácia de Manipulação
+113`t[Corpo de texto]`tDesc.: 20% à vista exceto industrializados.
+114`t[Normal]`tRua Nizo Jaime de Gusmão, 1226
+115`t[Normal]`t- Centro (Em frente à praça 5 de Agosto)
+116`t[Normal]`t(64) 3613-1313 /
+117`t[Normal]`t3623-2967
+119`t[Título 8]`tDroga Nunes
+120`t[Corpo de texto]`tDesc.: 17% em medicamentos originais, 40% em genéricos e 15% em perfumaria.
+121`t[Normal]`tRua 06, esq. 05, N°159 - Bairro Promissão
+122`t[Normal]`t(64) 98406-0533
+124`t[Título 8]`tDrogaria Saúde Center
+125`t[Corpo de texto]`tDesc.: 13% em medicamentos éticos, 15% nos denais departamento.
+---FROM 120---
+120`t[Corpo de texto]`tDesc.: 17% em medicamentos originais, 40% em genéricos e 15% em perfumaria.
+121`t[Normal]`tRua 06, esq. 05, N°159 - Bairro Promissão
+122`t[Normal]`t(64) 98406-0533
+124`t[Título 8]`tDrogaria Saúde Center
+125`t[Corpo de texto]`tDesc.: 13% em medicamentos éticos, 15% nos denais departamento.
+126`t[Normal]`tAv. Presidente Vargas Nº310
+127`t[Normal]`t- Setor Central
+128`t[Normal]`t(64) 98406-0533
+129`t[Título 8]`tDrogaria União
+130`t[Corpo de texto]`tDesc.: 16% à vista em dinheiro. (Exceto promoções).
+131`t[Normal]`tRua 11 N°420 – Bairro Promissão.
+132`t[Normal]`t(64) 3621-6161 /
+133`t[Normal]`t98455-7398
+135`t[Título 8]`tFarmácia Artesanal
+136`t[Corpo de texto]`tDesc.: 25% desconto.
+137`t[Normal]`tAv. Barrinha, Qd.03 Lt.04 Nº536 –
+138`t[Normal]`tJd. Bela Vista
+139`t[Normal]`t(64) 3612-1076 /
+140`t[Normal]`t99937-2244
+142`t[Título 8]`tDrogaria Cristo Redentor
+143`t[Corpo de texto]`tDesc.: Genérico 20% a 80% Éticos 20% e Perfumaria 20%.
+144`t[Normal]`tRua Vitoria Qd. 35 Lt. 32 – Dom Miguel
+145`t[Normal]`t(64) 3621-1062 /
+146`t[Normal]`t(64) 98441-7929
+149`t[Título 6]`tEQUIPAMENTOS HOSPITALARES E ASSISTÊNCIA
+151`t[Título 8]`tMed Shop
+152`t[Normal]`tDesc.:5% a 15% à vista. Rua Professor Joaquim Pedro esq. Rua Rui Barbosa, N°55 -
+153`t[Normal]`tCentro
+154`t[Normal]`t(64) 3621-5155 /
+155`t[Normal]`t98180-5156
+---FROM 150---
+151`t[Título 8]`tMed Shop
+152`t[Normal]`tDesc.:5% a 15% à vista. Rua Professor Joaquim Pedro esq. Rua Rui Barbosa, N°55 -
+153`t[Normal]`tCentro
+154`t[Normal]`t(64) 3621-5155 /
+155`t[Normal]`t98180-5156
+157`t[Título 8]`tR & T
+158`t[Normal]`tDesc.: de 5% a 15% à vista. Rua Rosulino Ferreira Guimaraes N°800 - Centro
+159`t[Normal]`t3621-4896 / 98180-4896
+161`t[Título 8]`tLOCCENTER
+162`t[Corpo de texto]`tDesc.: 15% no aluguel de produtos hospitalares.
+163`t[Normal]`tRua Augusta Bastos, N°730 - Centro
+164`t[Normal]`t64 3613-3782 /
+165`t[Normal]`t64 99277-9718
+168`t[Título 6]`tESCOLAS
+169`t[Título 8]`tColégio Educar
+170`t[Corpo de texto]`tDesc.: 30% nas mensalidades.
+171`t[Normal]`tRua Doze de Outubro, n° 42 -
+172`t[Normal]`tJardim Adriana
+173`t[Normal]`t(64)3624-2638
+176`t[Título 6]`tESTÉTICA
+177`t[Título 8]`tSolaris Conceito em Estética
+178`t[Corpo de texto]`tDesc.: De 15% a 70% à vista, pix e cartão débito em procedimentos.
+179`t[Normal]`tRua Rui Barbosa nº1261 - Centro
+180`t[Normal]`t(64) 3212-7473 WhatsApp /
+181`t[Normal]`t(64) 3212-7490
+183`t[Título 6]`tFISIOTERAPIA
+185`t[Título 8]`tAndressa Pamplona Felipe
+---FROM 220---
+220`t[Normal]`tRua Abel Pereira de Castro Nº1351
+221`t[Normal]`t- Setor Central
+222`t[Normal]`t(64) 99305-2884
+223`t[Título 8]`tJovenilda Pereira de Souza
+224`t[Corpo de texto]`tClínica Bambinos Espaço Terapêutico Infantil
+225`t[Normal]`tRua Abel Pereira de Castro Nº1351
+226`t[Normal]`t- Setor Central
+227`t[Normal]`t(64) 99305-2884
+229`t[Título 8]`tJosiana Nunes da Silva
+230`t[Corpo de texto]`tClínica Bambinos Espaço Terapêutico Infantil
+231`t[Normal]`tRua Abel Pereira de Castro Nº1351
+232`t[Normal]`t- Setor Central
+233`t[Normal]`t(64) 99305-2884
+235`t[Título 8]`tSheilla Medeiros Oliveira
+236`t[Corpo de texto]`tClínica Bambinos Espaço Terapêutico Infantil
+237`t[Normal]`tRua Abel Pereira de Castro Nº1351
+238`t[Normal]`t- Setor Central
+239`t[Normal]`t(64) 99305-2884
+242`t[Título 6]`tFLORICULTURA
+243`t[Título 8]`tAdonai
+244`t[Corpo de texto]`tDesc.:15% à vista.
+245`t[Normal]`tRua Wolney da Costa Martins, N°1374 – Residencial Veneza
+246`t[Normal]`t(64) 99226-5869
+248`t[Título 8]`tElli Flores
+249`t[Corpo de texto]`tDesc.: 10% à vista.
+250`t[Normal]`tRua Major Oscar Campos N°435 -
+251`t[Normal]`tJardim Marconal
+252`t[Normal]`t(64) 3613-0110 /
+253`t[Normal]`t99675-0110
+---FROM 260---
+260`t[Normal]`t99214-0707
+262`t[Título 8]`tClínica Otovive
+263`t[Corpo de texto]`tDesc.: 22% em Consultas 9% a 50% em exames.
+264`t[Normal]`tRua Rosulino Ferreira Guimarães nº 840 - Centro
+265`t[Normal]`t(64) 3623-855
+267`t[Título 8]`tClínica Radiológica
+268`t[Corpo de texto]`tDesconto especiais em exames de imagem
+269`t[Normal]`tRua Major Orcas Campos, N° 159
+270`t[Normal]`t- Setor Central
+271`t[Normal]`t(64) 3623-855
+272`t[Título 8]`tDay Medical Center
+273`t[Corpo de texto]`tDesconto especiais em exames de imagem
+274`t[Normal]`tAlameda Barrinha. 1800 -
+275`t[Normal]`tVila Modelo
+276`t[Normal]`t(64) 3051-5800
+278`t[Título 8]`tHospital do Câncer De Rio Verde
+279`t[Corpo de texto]`tDesc.: Especiais em Mamografia, Raio X, Ultrassom e Fisioterapia.
+280`t[Normal]`tRua Tiradentes N°822 – Bairro Santo Agostinho
+281`t[Normal]`t(64) 3612-2400
+284`t[Título 6]`tLABORATÓRIOS
+285`t[Título 8]`tLaboratório Rio Verde
+286`t[Normal]`tDesc.: 10% até 70%. Rua Tiradentes, N°822 - Santo Augustinho
+287`t[Normal]`tRua Goiânia, N°1031 - Centro (em frente ao cais)
+288`t[Normal]`tAv. 75 com Av. 22, N°758 -
+289`t[Normal]`tBairro Popular
+290`t[Normal]`tRua Abel Pereira de Castro, N°237 - Centro (em frente aos correios) Rua 09, esq. com Rua 06, N°80 - Bairro Promissão
+291`t[Normal]`tRua Joaquim Vaz do Nascimento, N°154 - Centro (Pax Rio Verde)
+292`t[Normal]`t(64) 3613-0831
+294`t[Título 8]`tLaboratório Labortest
+295`t[Corpo de texto]`tDesc.: 50% de desconto.
+---FROM 300---
+301`t[Título 6]`tNUTRICIONISTA
+302`t[Título 8]`tAna Carolina Muniz Ferreira
+303`t[Corpo de texto]`tDesc.: 35 % na consulta, inclui bioimpedância.
+304`t[Normal]`tGirassol Alimentos Saudáveis Rua Almiro de Moraes nº 490 –
+305`t[Normal]`tCentro
+306`t[Normal]`t(64) 99328 - 9792
+308`t[Título 8]`tMariana Batista P. Gomes
+309`t[Corpo de texto]`tDesc.: 66% na consulta.
+310`t[Normal]`tLaboratório Hormonal.
+311`t[Normal]`tRua Nizo Jaime de Gusmão 369 -
+312`t[Normal]`tVila Amalia
+313`t[Normal]`t(64) 3602-7300
+316`t[Título 6]`tÓTICAS
+317`t[Título 8]`tÓtica Laíz
+318`t[Corpo de texto]`tDesc.: 30% à vista, cartão de crédito ou crediário.
+319`t[Normal]`tAv. 77, N°455 - Bairro Popular Rua 11, N°474 – Bairro Promissão Avenida Barrinha, 06 -
+320`t[Normal]`tBairro Jd. Bela Vista
+321`t[Normal]`tRua Professor Jerônimo Ferreira Sobrinho, N°576 - Centro
+322`t[Normal]`t(64) 3623-5878/ 3602-2022/
+323`t[Normal]`t2142-1516 / 2141-1527
+325`t[Título 8]`tBella Ótica
+326`t[Corpo de texto]`tDesc.: 35% à vista /Débito/ Crédito.
+327`t[Normal]`tAvenida Presidente Vargas,
+328`t[Normal]`tN°271 - Centro
+329`t[Normal]`t(64) 3613-3296 /
+330`t[Normal]`t98406-6287
+332`t[Título 8]`tÓtica 99
+333`t[Normal]`tDesc.: 15% em todas as lentes Rua 20 Nº159 - Bairro Popular Av. Presidente Vargas, 444
+334`t[Normal]`t- Jardim Goiás
+335`t[Normal]`t(64) 99950-9990

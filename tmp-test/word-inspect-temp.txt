@@ -1,0 +1,140 @@
+﻿PARA_COUNT=543
+SECTIONS=2
+STORY_LEN=12439
+1`t[Título 2]`tÍndice
+2`t[]`tRio Verde	1
+3`t[Sumário 1]`tMontividiu	15
+4`t[Sumário 1]`tAparecida do Rio Doce	16
+5`t[Sumário 1]`tSanto Antônio da Barra	17
+10`t[Título 3]`tAcesse nossas Redes Sociais:
+11`t[Título 4]`t@paxrioverde / @paxmontividiu
+12`t[Título 7]`tE fique por dentro de todas as nossas parcerias!
+14`t[Título 5]`tWhatsApp - Convênios
+15`t[Título 9]`t/(64) 98403-7105
+19`t[Normal]`tVersão 15.05.2026
+22`t[Normal]`t*sujeito a alteração sem aviso prévio
+24`t[Título 1]`tRio Verde
+26`t[Título 6]`tACADEMIA
+27`t[Título 8]`tAtlética Academia
+28`t[Corpo de texto]`tDesc.: 15% à vista na mensalidade.
+29`t[Normal]`tRua Jerônimo Martins, 536 - Pq.
+30`t[Normal]`tBandeirantes
+31`t[Normal]`t(64) 98112-8792
+34`t[Título 6]`tACUPUNTURISTA
+35`t[Título 8]`tDr. Washington Fábio Pacheco
+36`t[Corpo de texto]`tDesc.: R$90,00 a sessão para o associado.
+37`t[Normal]`tRua Rui Barbosa n°1261 – Centro Clínica Solares
+38`t[Normal]`t(64) 3212–7473
+41`t[Título 6]`tALIMENTAÇÃO
+42`t[Título 8]`tMontana Grill
+43`t[Corpo de texto]`tDesc.: Até 15% de desconto no cardápio.
+44`t[Normal]`tBuriti Shopping
+45`t[Normal]`t(64) 99906-0990
+47`t[Título 8]`tPicanha’s Bar e Restaurante
+48`t[Corpo de texto]`tDesc.: 15% de desconto no rodízio.
+49`t[Normal]`tRua Sebastião Freitas da Silva, nº 48, Qd. 22, Lt.12 - Vila Amália
+50`t[Normal]`t(64) 3051-0033 /
+51`t[Normal]`t(64) 99271-1184
+53`t[Título 8]`tQuero Açaí
+54`t[Corpo de texto]`tDesc.: 10% de desconto no cardápio (exceto em promoções).
+55`t[Normal]`tLoja I Rua Major Oscar Campos, 511 - Centro.
+56`t[Normal]`tLoja II Rua 09 Qd.02 Lt.26 - Residencial Tocantins (Drive Thru)
+57`t[Normal]`t(64) 3621-3860 / 3050-5029
+59`t[Título 8]`tQuero Açaí Morada do Sol
+60`t[Corpo de texto]`tDesc. 10% de desconto no cardápio (exceto promoções).
+61`t[Normal]`tRua Rosolino Campos N.637 -
+62`t[Normal]`tMorada do Sol
+63`t[Normal]`t(64) 3613-3375 /
+64`t[Normal]`t(64) 99225-8879
+67`t[Título 6]`tCINEMA
+68`t[Título 8]`tCine A
+69`t[Corpo de texto]`tValor único: R$10,00 nas sessões.
+70`t[Normal]`tAv. Presidente Vargas N°1470 - Jardim Goiás (Shopping Rio Verde)
+71`t[Normal]`t(64) 3612-4216
+74`t[Título 6]`tCLÍNICA
+75`t[Título 8]`tClínica Otovive
+76`t[Corpo de texto]`tDesc.: 22% em Consultas 9% a 50% em exames.
+77`t[Normal]`tRua Rosulino Ferreira Guimarães nº 840 - Centro
+78`t[Normal]`t(64) 3623-855
+79`t[Normal]`tClínica Radiológica
+80`t[Normal]`tDesconto especiais em exames de imagem
+81`t[Normal]`tRua Major Orcas Campos, N° 159
+82`t[Normal]`t- Setor Central
+83`t[Normal]`t(64) 3623-855
+84`t[Normal]`tDay Medical Center
+85`t[Normal]`tDesconto especiais em exames de imagem
+86`t[Normal]`tAlameda Barrinha. 1800 -
+87`t[Normal]`tVila Modelo
+88`t[Normal]`t(64) 3051-5800
+90`t[Título 8]`tHospital do Câncer De Rio Verde
+91`t[Corpo de texto]`tDesc.: Especiais em Mamografia, Raio X, Ultrassom e Fisioterapia.
+92`t[Normal]`tRua Tiradentes N°822 – Bairro Santo Agostinho
+93`t[Normal]`t(64) 3612-2400
+96`t[Título 6]`tCLÍNICA VETERINÁRIA
+98`t[Título 6]`tCURSOS E TREINAMENTOS
+99`t[Título 8]`tCentro Universitário UNIBRAS/ Associação de Ensino Superior de Goiás - AESGO
+100`t[Corpo de texto]`tDesc.: 10% de desconto nas mensalidades
+101`t[Normal]`t.Rua Doze de outubro Nº42 -
+102`t[Normal]`tJardim Adriana
+103`t[Normal]`t(64) 3512-9932
+105`t[Título 8]`tExcellent Global
+106`t[Corpo de texto]`tDesc.: 40% nas Mensalidades.
+107`t[Normal]`tRua Almiro de Moraes, N°554 -
+108`t[Normal]`tSetor Central
+109`t[Normal]`t(64) 3051-0015 /
+110`t[Normal]`t(64) 99995-8013
+112`t[Título 8]`tInstituto Você
+113`t[Corpo de texto]`tDesc.: 20% nos treinamentos.
+114`t[Normal]`tRua 55, N°1326 – Setor Aeroporto
+115`t[Normal]`t(62) 3942-5456 /
+116`t[Normal]`t99962-6522
+118`t[Título 8]`tUnidombosco - Cursos Ead
+119`t[Corpo de texto]`tDesc.: 20% de desconto nas mensalidades Polo Ead .
+120`t[Normal]`t(64) 3602-1693
+123`t[Título 6]`tEQUIPAMENTOS HOSPITALARES E ASSISTÊNCIA
+124`t[Título 8]`tMed Shop
+125`t[Corpo de texto]`tDesc.:5% a 15% à vista. Rua Professor Joaquim Pedro esq. Rua Rui Barbosa, N°55 -
+126`t[Normal]`tCentro
+127`t[Normal]`t(64) 3621-5155 /
+128`t[Normal]`t98180-5156
+131`t[Título 6]`tESCOLAS
+132`t[Título 8]`tColégio Educar
+133`t[Corpo de texto]`tDesc.: 30% nas mensalidades.
+134`t[Normal]`tRua Doze de Outubro, n° 42 -
+135`t[Normal]`tJardim Adriana
+136`t[Normal]`t(64)3624-2638
+139`t[Título 6]`tESTÉTICA
+140`t[Título 8]`tSolaris Conceito em Estética
+141`t[Corpo de texto]`tDesc.: De 15% a 70% à vista, pix e cartão débito em procedimentos.
+142`t[Normal]`tRua Rui Barbosa nº1261 - Centro
+143`t[Normal]`t(64) 3212-7473 WhatsApp /
+144`t[Normal]`t(64) 3212-7490
+147`t[Título 6]`tFARMÁCIA DROGARIA E MANIPULAÇÃO
+148`t[Título 8]`tA Terapêutica Farmácia de Manipulação
+149`t[Corpo de texto]`tDesc.: 20% à vista exceto industrializados.
+150`t[Normal]`tRua Nizo Jaime de Gusmão, 1226
+151`t[Normal]`t- Centro (Em frente à praça 5 de Agosto)
+152`t[Normal]`t(64) 3613-1313 /
+153`t[Normal]`t3623-2967
+155`t[Título 8]`tDroga Nunes
+156`t[Corpo de texto]`tDesc.: 17% em medicamentos originais, 40% em genéricos e 15% em perfumaria.
+157`t[Normal]`tRua 06, esq. 05, N°159 - Bairro Promissão
+158`t[Normal]`t(64) 98406-0533
+160`t[Título 8]`tDrogaria Cristo Redentor
+161`t[Corpo de texto]`tDesc.: Genérico 20% a 80% Éticos 20% e Perfumaria 20%.
+162`t[Normal]`tRua Vitoria Qd. 35 Lt. 32 – Dom Miguel
+163`t[Normal]`t(64) 3621-1062 /
+164`t[Normal]`t(64) 98441-7929
+166`t[Título 8]`tDrogaria Saúde Center
+167`t[Corpo de texto]`tDesc.: 13% em medicamentos éticos, 15% nos denais departamento.
+168`t[Corpo de texto]`tAv. Presidente Vargas Nº310
+169`t[Normal]`t- Setor Central
+170`t[Normal]`t(64) 98406-0533
+172`t[Título 8]`tDrogaria União
+173`t[Corpo de texto]`tDesc.: 16% à vista em dinheiro. (Exceto promoções).
+174`t[Normal]`tRua 11 N°420 – Bairro Promissão.
+175`t[Normal]`t(64) 3621-6161 /
+176`t[Normal]`t98455-7398
+178`t[Título 8]`tFarmácia Artesanal
+179`t[Corpo de texto]`tDesc.: 25% desconto.
+180`t[Normal]`tAv. Barrinha, Qd.03 Lt.04 Nº536 –
